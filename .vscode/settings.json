@@ -1,0 +1,14 @@
+{
+    "C_Cpp.errorSquiggles": "enabled",
+    "files.associations": {
+        "stm32f10x.h": "c",
+        "stm32f10x_conf.h": "c",
+        "delay.h": "c",
+        "led.h": "c",
+        "pid.h": "c",
+        "pid_proc.h": "c",
+        "pid_core.h": "c",
+        "pwm.h": "c",
+        "tim6.h": "c"
+    }
+}
